@@ -1,0 +1,5 @@
+export const scentFamilies = ['Sweet & Fruity','Floral','Woody','Oud & Oriental','Fresh & Clean','Vanilla & Gourmand','Musky']
+export const scentStatements = ['Confident','Soft but unforgettable','Luxury','Seductive','Fresh and clean','Playful','Mysterious']
+export const scentTypes = ['Perfume','Body mist','Body spray','Combo','Perfume oil','Not sure']
+export const scentRecipients = ['Me','Him','Her','Unisex','A gift for someone']
+export const scentOccasions = ['Everyday','Work','Date night','Party','Wedding','Gift']
